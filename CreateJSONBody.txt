@@ -1,0 +1,13 @@
+{
+  "customerId": 134501,
+  "lines": [
+    { "productId": 1, "quantity": 3 },
+    { "productId": 3, "quantity": 1 }
+  ],
+  "buyLoyaltyMembership": true,
+  "recipient": "John Doe",
+  "addressLine": "123 Baker Street",
+  "city": "London",
+  "postcode": "W1U6TP",
+  "phone": "+44 123456789"
+}

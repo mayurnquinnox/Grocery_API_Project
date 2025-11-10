@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+**/*.db
+node_modules/
+npm-debug.log
+dist/
+/IMPLEMENTATION_REPORT.json
